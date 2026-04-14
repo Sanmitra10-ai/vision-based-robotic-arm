@@ -3,6 +3,7 @@ Vision-guided robotic arm for color-based pick-and-place sorting
 # Vision-Based Robotic Arm for Color Sorting
 
 This project demonstrates a vision-guided robotic arm capable of detecting colored objects and performing automated pick-and-place operations.
+for more info check out my linkedin post - https://www.linkedin.com/posts/kundan-bodkhe-11478b289_robotics-computervision-automation-ugcPost-7416535251029676033-ozi1?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEYPduABA_aGvH5KX56BUHIN9nPvkQboY4I
 
 ## Overview
 
